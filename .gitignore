@@ -145,3 +145,4 @@ out/
 *.bak[0-9]*
 *.bak_*
 build.log
+build.env
